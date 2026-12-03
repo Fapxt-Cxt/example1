@@ -1,2 +1,2 @@
-# Example1
+# example1
 ## New Topic
